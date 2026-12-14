@@ -279,3 +279,5 @@
     visibility: hidden;
   }
 }
+/* Mantém a barra de navegação estável antes do primeiro render. */
+.app-nav:empty { min-height: 66px; }
