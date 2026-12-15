@@ -144,7 +144,7 @@
       h =
         "<h3>Perfil</h3><p>Gerencie a sua conta.</p>" +
         item("Atleta", "Plano grátis") +
-        '<button class="pill" data-screen="vip">Conhecer o VIP</button><h4>Conta</h4>' +
+        '<button class="pill" data-screen="pro">Conhecer o Pro</button><h4>Conta</h4>' +
         [
           "Alterar nome",
           "Alterar senha",
@@ -156,9 +156,9 @@
         ]
           .map((n) => item(n, "›"))
           .join("");
-    } else if (screen === "vip") {
+    } else if (screen === "pro") {
       h =
-        "<h3>Seja VIP</h3><p>Benefícios previstos para o lançamento.</p><h4>O que você ganha</h4>" +
+        "<h3>Me Monitora Pro</h3><p>Benefícios previstos para o lançamento.</p><h4>O que você ganha</h4>" +
         benefits.map((n) => item(n, "✓")).join("") +
         "<p>Assinaturas não disponíveis nesta demonstração.</p>";
     } else if (screen === "login") {
