@@ -53,10 +53,18 @@ footer a:hover {
   color: white;
 }
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-size: 24px;
   font-weight: 800;
   letter-spacing: -1.4px;
   text-decoration: none;
+}
+.brand-logo {
+  display: block;
+  flex-shrink: 0;
+  border-radius: 6px;
 }
 .hero {
   position: relative;
