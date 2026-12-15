@@ -231,7 +231,7 @@ p {
   background: #111;
   min-height: 160px;
 }
-.vip {
+.pro {
   background: linear-gradient(110deg, #eee, #aaa);
   color: #111;
   padding: clamp(28px, 6vw, 72px);
@@ -241,16 +241,16 @@ p {
   gap: 30px;
   align-items: center;
 }
-.vip p,
-.vip .tag {
+.pro p,
+.pro .tag {
   color: #333;
 }
-.vip .btn {
+.pro .btn {
   background: #111;
   color: white;
   border-color: #111;
 }
-.vipmark {
+.pro-mark {
   font-size: clamp(64px, 12vw, 160px);
   font-weight: 800;
   letter-spacing: -0.1em;
@@ -273,7 +273,7 @@ a:focus-visible {
 @media (max-width: 760px) {
   .hero,
   .split,
-  .vip {
+  .pro {
     grid-template-columns: 1fr;
     gap: 24px;
   }
@@ -291,7 +291,7 @@ a:focus-visible {
   .section {
     padding: 44px 0;
   }
-  .vipmark {
+  .pro-mark {
     text-align: left;
   }
   nav {
@@ -325,7 +325,7 @@ a:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 2px;
 }
-.vip .btn:focus-visible {
+.pro .btn:focus-visible {
   outline-color: #111;
 }
 h1,
@@ -371,10 +371,10 @@ nav a {
     gap: 10px;
     padding: 12px 15px;
   }
-  .vip {
+  .pro {
     padding: 22px;
   }
-  .vip ul {
+  .pro ul {
     padding-left: 20px;
   }
 }
