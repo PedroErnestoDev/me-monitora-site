@@ -26,3 +26,16 @@ function configureTilt() {
 stage.addEventListener("pointerleave", centerPhone);
 allowTilt.addEventListener("change", configureTilt);
 configureTilt();
+
+// Reveal each block once. Content stays visible without JavaScript.
+if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const entrance = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("entered");
+        observer.unobserve(entry.target);
+      }
+    }
+  });
+  document.querySelectorAll(".section, footer").forEach(block => entrance.observe(block));
+}
