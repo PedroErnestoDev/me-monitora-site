@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#080808">
-    <link rel="stylesheet" href="style.css?v=phone2">
+    <link rel="stylesheet" href="style.css?v=motion1">
     <title>Me Monitora | App de hábitos e metas para Android</title>
     <meta
       name="description"
@@ -63,7 +63,7 @@
       <section class="hero">
         <div>
           <span class="tag">Me Monitora para Android</span>
-          <h1>Seus hábitos.<br><span>Seu ritmo.</span></h1>
+          <h1><strong>Seus hábitos.</strong> <span>Seu ritmo.</span></h1>
           <p>
             Veja o que falta para hoje, marque cada hábito com um toque e acompanhe seu progresso na semana.
           </p>
@@ -73,10 +73,14 @@
           </div>
           <small class="tag">Lançamento em preparação</small>
         </div>
-        <figure class="hero-phone" id="demo">
-          <img src="/telas/hoje.png" width="246" height="482" fetchpriority="high"
-            alt="Tela inicial do Me Monitora com calendário semanal, resumo do dia e lista de hábitos">
-        </figure>
+        <div class="phone-stage">
+          <div class="orbit" aria-hidden="true"></div>
+          <figure class="hero-phone" id="demo">
+            <img src="/telas/hoje.png" width="246" height="482" fetchpriority="high"
+              alt="Tela inicial do Me Monitora com calendário semanal, resumo do dia e lista de hábitos">
+            <span class="reflection" aria-hidden="true"></span>
+          </figure>
+        </div>
       </section>
       <section class="section" id="telas" aria-labelledby="titulo-telas">
         <div class="tour-head">
@@ -288,6 +292,7 @@
       </nav>
       <small>© 2026 Me Monitora</small>
     </footer>
+    <script src="movimento.js" defer></script>
     <script src="telas.js" defer></script>
   </body>
 </html>
