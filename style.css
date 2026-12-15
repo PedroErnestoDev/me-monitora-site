@@ -565,3 +565,116 @@ nav a {
     font-size: 14px;
   }
 }
+
+.hero h1 > * {
+  display: block;
+  font-weight: inherit;
+}
+.phone-stage {
+  display: grid;
+  place-items: center;
+  perspective: 1100px;
+}
+.hero-phone {
+  position: relative;
+}
+.orbit {
+  position: absolute;
+  width: min(100%, 460px);
+  aspect-ratio: 1;
+  border: 1px solid #ffffff24;
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px #ffffff04, inset 0 0 50px #ffffff08;
+  transform: rotate(64deg);
+}
+.orbit::before,
+.orbit::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+}
+.orbit::before {
+  inset: 9%;
+  border: 1px solid #ffffff1f;
+  border-right-color: #ffffff8c;
+}
+.orbit::after {
+  width: 7px;
+  height: 7px;
+  background: white;
+  top: -4px;
+  left: calc(50% - 3.5px);
+  box-shadow: 0 0 14px 3px #ffffff8c;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes reveal-line {
+  from { clip-path: inset(0 0 100%); transform: translateY(35%); }
+  to { clip-path: inset(-10%); transform: translateY(0); }
+}
+@keyframes present-phone {
+  from { transform: translateY(40px) rotateY(-38deg) rotateZ(6deg) scale(.88); }
+  to { transform: none; }
+}
+@keyframes trace-progress {
+  from { opacity: 0; transform: rotate(-135deg) scale(.75); }
+  to { opacity: 1; transform: rotate(64deg) scale(1); }
+}
+@keyframes light-sweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 > * {
+    animation: reveal-line .72s cubic-bezier(.2,.8,.2,1) backwards;
+  }
+  .hero h1 span {
+    animation-delay: .12s;
+  }
+  .hero p, .hero .actions, .hero small {
+    animation: rise .62s ease-out .22s backwards;
+  }
+  .hero .actions, .hero small {
+    animation-delay: .35s;
+  }
+  .orbit {
+    animation: trace-progress 1.9s cubic-bezier(.22,.75,.24,1) backwards;
+  }
+  .hero-phone {
+    animation: present-phone 1.15s cubic-bezier(.16,.85,.23,1) backwards;
+    transition: transform .32s ease-out;
+  }
+  .reflection {
+    position: absolute;
+    inset: 5px;
+    overflow: hidden;
+    border-radius: 35px;
+    pointer-events: none;
+  }
+  .reflection::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(112deg, transparent 27%, #ffffff30 49%, transparent 68%);
+    animation: light-sweep 1.2s ease-in-out .5s both;
+  }
+  .hero .btn, .tour img {
+    transition: transform .28s ease, box-shadow .28s ease;
+  }
+  .hero .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px #ffffff1c;
+  }
+  .tour a:hover img {
+    transform: translateY(-5px) scale(1.025);
+  }
+  @supports (animation-timeline: view()) {
+    .tour-head, .tour, #recursos .tiles, #evolucao .split, #pro {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 25%;
+    }
+  }
+}
