@@ -5,11 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#080808">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="demo.css">
     <title>Me Monitora | App de hábitos e metas para Android</title>
     <meta
       name="description"
-      content="Experimente o Me Monitora no navegador. Marque hábitos, veja o progresso do dia e conheça os planos previstos para Android antes do lançamento.">
+      content="Conheça o Me Monitora, app de hábitos para Android. Veja as telas reais, acompanhe sua rotina diária e conheça os recursos do plano Pro.">
     <link rel="canonical" href="https://memonitora.app.br/">
     <meta name="robots" content="max-image-preview:large">
     <meta property="og:type" content="website">
@@ -21,7 +20,7 @@
       content="Me Monitora | App de hábitos e metas para Android">
     <meta
       property="og:description"
-      content="Experimente o Me Monitora no navegador. Marque hábitos, veja o progresso do dia e conheça os planos previstos para Android antes do lançamento.">
+      content="Conheça o Me Monitora, app de hábitos para Android. Veja as telas reais, acompanhe sua rotina diária e conheça os recursos do plano Pro.">
     <meta
       property="og:image"
       content="https://memonitora.app.br/me-monitora.png">
@@ -37,7 +36,7 @@
         "@type": "WebSite",
         "url": "https://memonitora.app.br/",
         "name": "Me Monitora",
-        "description": "Experimente o Me Monitora no navegador. Marque hábitos, veja o progresso do dia e conheça os planos previstos para Android antes do lançamento.",
+        "description": "Conheça o Me Monitora, app de hábitos para Android. Veja as telas reais, acompanhe sua rotina diária e conheça os recursos do plano Pro.",
         "inLanguage": "pt-BR"
       }
     </script>
@@ -70,32 +69,15 @@
             hoje e acompanhe suas metas ao longo da semana.
           </p>
           <div class="actions">
-            <a class="btn" href="#demo">Testar o app</a
-            ><a class="btn alt" href="#telas">Ver telas do app</a>
+            <a class="btn" href="#telas">Ver telas do app</a>
+            <a class="btn alt" href="#pro">Conhecer o Pro</a>
           </div>
           <small class="tag">Android · Lançamento em preparação</small>
         </div>
-        <div class="demo-wrap" id="demo" tabindex="-1">
-          <h2 class="tag">Demonstração com dados fictícios</h2>
-          <noscript
-            >Ative o JavaScript para testar ou
-            <a href="/guia/">siga o guia semanal</a>.</noscript
-          >
-          <div class="app-demo" id="app-demo" hidden>
-            <div class="app-content" id="app-content"></div>
-            <div class="app-nav" id="app-nav"></div>
-          </div>
-          <div class="demo-links" hidden>
-            <button type="button" data-screen="ranking">Ranking</button
-            ><button type="button" data-screen="pro">Pro</button
-            ><button type="button" data-screen="login">Login</button
-            ><button type="button" data-screen="conquistas">Conquistas</button>
-          </div>
-          <p class="demo-note">
-            Demonstração independente. As alterações ficam nesta página e somem
-            ao recarregar.
-          </p>
-        </div>
+        <figure class="hero-phone" id="demo">
+          <img src="/telas/hoje.png" width="720" height="1412" fetchpriority="high"
+            alt="Tela inicial do Me Monitora com calendário semanal, resumo do dia e lista de hábitos">
+        </figure>
       </section>
       <section class="section" id="telas" aria-labelledby="titulo-telas">
         <div class="tour-head">
@@ -160,8 +142,7 @@
           </article>
         </div>
         <div class="actions">
-          <a class="btn" href="#demo">Testar no navegador</a>
-          <a class="btn alt" href="#pro">Ver benefícios do Pro</a>
+          <a class="btn" href="#pro">Ver benefícios do Pro</a>
         </div>
         <dialog aria-label="Tela ampliada">
           <form method="dialog"><button aria-label="Fechar imagem">×</button></form>
@@ -175,8 +156,8 @@
             <h2>Transforme sua rotina.<br>No seu ritmo.</h2>
           </div>
           <p>
-            Experimente marcar “Estudar” na demonstração. Com três dos quatro
-            hábitos concluídos, o painel passa de 50% para 75%.
+            Organize seus hábitos por dia, marque o que concluiu e veja quanto
+            falta para completar a rotina.
           </p>
         </div>
         <div class="tiles">
@@ -309,6 +290,5 @@
       <small>© 2026 Me Monitora</small>
     </footer>
     <script src="telas.js" defer></script>
-    <script src="demo.js" defer></script>
   </body>
 </html>
