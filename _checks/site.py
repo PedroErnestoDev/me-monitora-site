@@ -51,6 +51,10 @@ for url, doc in {**pages, base + '404.html': error}.items():
             continue
         targets.add(link)
         target, _, fragment = link.partition('#')
+        asset = Path(urlsplit(target).path.lstrip("/"))
+        if asset.suffix in {".png", ".webp"}:
+            assert asset.is_file(), link
+            continue
         assert target in pages, link
         graph[url].add(target)
         if fragment:

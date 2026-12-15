@@ -386,3 +386,113 @@ nav a {
 .bars span:nth-child(5) { height: 68%; }
 .bars span:nth-child(6) { height: 95%; }
 .bars span:nth-child(7) { height: 85%; }
+
+.tour-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.tour-head h2 {
+  margin-bottom: 12px;
+}
+#telas p {
+  margin-bottom: 0;
+}
+.tour-head p {
+  max-width: none;
+}
+#telas button {
+  background: #171717;
+  color: white;
+  font-size: 24px;
+  border: 1px solid #555;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+}
+#telas button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+#telas button:enabled:hover {
+  background: #383838;
+}
+.tour {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 40px) / 3);
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #777 #222;
+  padding-bottom: 20px;
+}
+.tour article {
+  scroll-snap-align: start;
+}
+.tour a {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse, #555, #202020 75%);
+  border-radius: 22px;
+  padding: 24px 12px;
+  cursor: zoom-in;
+}
+.tour a:focus-visible {
+  outline-offset: -4px;
+}
+.tour img {
+  width: min(88%, 238px);
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 0 0 3px #070707, 0 0 0 4px #777, 0 10px 20px #0008;
+}
+.tour h3 {
+  margin: 18px 0 6px;
+  line-height: 1.2;
+}
+.tour .tag {
+  margin-left: 10px;
+  vertical-align: middle;
+}
+#telas .actions {
+  margin-bottom: 0;
+}
+#telas dialog {
+  background: transparent;
+  padding: 0;
+  border: 0;
+}
+#telas dialog::backdrop {
+  background: #000e;
+}
+#telas dialog img {
+  display: block;
+  max-width: 90vw;
+  max-height: 82dvh;
+  border-radius: 18px;
+}
+#telas form {
+  text-align: right;
+  margin-bottom: 6px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tour {
+    scroll-behavior: smooth;
+  }
+}
+@media (max-width: 960px) {
+  .tour {
+    grid-auto-columns: calc(50% - 10px);
+  }
+}
+@media (max-width: 640px) {
+  .tour {
+    grid-auto-columns: 90%;
+  }
+}
