@@ -1,8 +1,10 @@
 # Checklist de lançamento do Me Monitora
 
 - [ ] Confirmar identificação do responsável pelo tratamento e fornecedor.
-- [ ] Criar e testar caixa oficial de atendimento. Publicar somente endereço confirmado.
-- [ ] Implementar solicitação externa de exclusão por e-mail ou formulário funcional, sem pedir senhas ou códigos. Confirmar identidade de forma proporcional e registrar atendimento com acesso restrito.
+- [x] Endereço de atendimento provisório indicado pelo responsável: ernestopedro284@gmail.com.
+- [ ] Testar recebimento, resposta e acesso à caixa de atendimento; manter autenticação em duas etapas.
+- [x] Adicionar links de solicitação externa por e-mail e instruções sem pedir senhas ou códigos.
+- [ ] Testar o envio a partir da página e validar o atendimento manual de ponta a ponta. Confirmar identidade de forma proporcional e registrar atendimento com acesso restrito.
 - [ ] Validar exclusão administrativa no Firebase Authentication, Firestore (incluindo subcoleções e ranking), RevenueCat e demais fornecedores conforme aplicável; confirmar retenções legais, prazos e backups.
 - [ ] Finalizar política e termos com dados reais: responsável, contato, categorias, finalidades, bases legais, compartilhamentos, transferências, retenção, direitos, segurança, publicidade e assinaturas. Retirar avisos preliminares só após validação.
 - [ ] Conferir Segurança dos dados na Play Console com os SDKs finais.
